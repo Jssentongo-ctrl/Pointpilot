@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Guider | Amex → Avios</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+  :root{
+    --bg:#0B0F1F; --surface:#12172B; --surface-2:#1A2140;
+    --border:#262E52; --border-2:#2E3760;
+    --text:#EDE7D6; --muted:#8A93BE; --muted-2:#5C6690; --faint:#42497A;
+    --gold:#F2C744; --tile-border:#3A4368;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Space Grotesk',sans-serif;
+    display:flex;flex-direction:column;align-items:center;padding:0 16px 48px;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  a{color:inherit;text-decoration:none;}
+
+  nav{width:100%;max-width:760px;display:flex;align-items:center;justify-content:space-between;
+    padding:24px 0;flex-wrap:wrap;gap:12px;border-bottom:1px solid var(--border);margin-bottom:36px;}
+  .brand{display:flex;align-items:center;gap:8px;}
+  .brand .plane{color:var(--gold);transform:rotate(-45deg);display:inline-block;}
+  .brand span{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);}
+  .links{display:flex;gap:22px;flex-wrap:wrap;}
+  .links a{font-size:13px;color:var(--muted);transition:color .15s;}
+  .links a:hover,.links a.active{color:var(--gold);}
+
+  main{width:100%;max-width:760px;}
+  h1{font-size:26px;margin:0 0 6px;}
+  .lead{color:var(--muted);font-size:14px;margin-bottom:32px;}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:56px;}
+  @media(max-width:600px){.grid{grid-template-columns:1fr;}}
+  .card-link{display:block;background:var(--surface);border:1px solid var(--border);
+    border-radius:12px;padding:18px 20px;transition:border-color .15s;}
+  .card-link:hover{border-color:var(--gold);}
+  .card-eyebrow{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted-2);margin-bottom:6px;}
+  .card-title{font-size:16px;font-weight:600;}
+
+  article{scroll-margin-top:24px;background:var(--surface);border:1px solid var(--border);
+    border-radius:14px;padding:28px;margin-bottom:20px;}
+  article h2{font-size:19px;margin:0 0 12px;color:var(--gold);}
+  article p{font-size:14px;line-height:1.7;color:var(--text);margin:0 0 14px;}
+  article p:last-child{margin-bottom:0;}
+  article .tag{display:inline-block;font-size:10px;letter-spacing:.15em;text-transform:uppercase;
+    color:var(--muted-2);border:1px solid var(--border-2);border-radius:20px;padding:3px 10px;margin-bottom:14px;}
+  .soon{opacity:.55;}
+  .soon .tag{color:var(--gold);border-color:var(--gold);}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="brand"><span class="plane">✈</span><span>Amex → Avios</span></a>
+  <div class="links">
+    <a href="index.html">Kalkylator</a>
+    <a href="guider.html" class="active">Guider</a>
+    <a href="matchning.html">Vilket program passar mig?</a>
+    <a href="omvand.html">Omvänd kalkylator</a>
+  </div>
+</nav>
+
+<main>
+  <h1>Guider</h1>
+  <p class="lead">Grunderna i Membership Rewards och hur du får ut mest av dina poäng.</p>
+
+  <div class="grid">
+    <a class="card-link" href="#mr"><div class="card-eyebrow">Grunder</div><div class="card-title">Vad är Membership Rewards?</div></a>
+    <a class="card-link" href="#eurobonus"><div class="card-eyebrow">Program</div><div class="card-title">Så fungerar SAS EuroBonus</div></a>
+    <a class="card-link" href="#flyingblue"><div class="card-eyebrow">Guide</div><div class="card-title">Amex → Flying Blue: Den kompletta guiden</div></a>
+    <a class="card-link" href="#business"><div class="card-eyebrow">Strategi</div><div class="card-title">Så hittar du Business Class för poäng</div></a>
+    <a class="card-link" href="#bonus"><div class="card-eyebrow">Strategi</div><div class="card-title">Transferbonusar – så fungerar de</div></a>
+  </div>
+
+  <article id="mr">
+    <span class="tag">Grunder</span>
+    <h2>Vad är Membership Rewards?</h2>
+    <p>Membership Rewards är American Express poängprogram. Du samlar poäng när du handlar med ditt Amex-kort, och poängen läggs i en gemensam pool oavsett vilket Amex-kort de kommer från.</p>
+    <p>Poängen kan du sedan använda på flera sätt: föra över till flyg- och hotellpartners (det den här sidan handlar om), lösa in mot resor direkt hos Amex Travel, eller använda i Amex webbutik. Överföring till en partner som Avios eller EuroBonus ger normalt mest värde per poäng jämfört med att handla varor eller presentkort.</p>
+    <p>Varje partner har sin egen överföringskurs (hur många Amex-poäng som krävs per partnerpoäng), ett minimibelopp och ofta ett stegvärde som överföringen måste följa. Se startsidans kalkylator för aktuella kurser.</p>
+  </article>
+
+  <article id="eurobonus">
+    <span class="tag">Program</span>
+    <h2>Så fungerar SAS EuroBonus</h2>
+    <p>EuroBonus är SAS lojalitetsprogram. Du tjänar EuroBonus-poäng när du flyger med SAS och vissa partnerbolag, och kan lösa in dem mot flygbiljetter, uppgraderingar och andra förmåner i SAS shop.</p>
+    <p>Från Amex Membership Rewards överförs poäng till EuroBonus i steg om 29, med kursen 29 Amex-poäng per 1 EuroBonus-poäng. Överföringen brukar ta några arbetsdagar och går inte att ångra när den väl är genomförd.</p>
+    <p>EuroBonus är särskilt relevant om du reser mycket inom Norden och Europa, eftersom SAS har ett tätt nät av avgångar från svenska flygplatser.</p>
+  </article>
+
+  <article id="flyingblue">
+    <span class="tag">Guide</span>
+    <h2>Amex → Flying Blue: Den kompletta guiden</h2>
+    <p>Flying Blue är det gemensamma lojalitetsprogrammet för Air France och KLM. Det är ett populärt mål för Amex-poäng eftersom Air France/KLM trafikerar ett stort antal destinationer med goda anslutningsmöjligheter via Paris och Amsterdam.</p>
+    <p>Kursen från Amex Membership Rewards till Flying Blue är 29 Amex-poäng per Flying Blue-mile, i steg om 29. Håll utkik efter tillfälliga transferbonusar från Amex, då kursen periodvis kan bli förmånligare.</p>
+    <p>Flying Blues eget program använder en dynamisk prissättning ("Flying Blue Miles"-nivåer) snarare än ett fast fastprisschema, vilket innebär att priset i miles för en biljett kan variera beroende på efterfrågan och bokningsklass.</p>
+  </article>
+
+  <article id="business" class="soon">
+    <span class="tag">Kommer snart</span>
+    <h2>Så hittar du Business Class för poäng</h2>
+    <p>Den här guiden håller på att skrivas. Den kommer gå igenom hur du söker efter award-utrymme i Business Class hos olika allianser, vilka verktyg som finns för att se tillgänglighet, och vad som påverkar hur många poäng en biljett kostar.</p>
+  </article>
+
+  <article id="bonus" class="soon">
+    <span class="tag">Kommer snart</span>
+    <h2>Transferbonusar – så fungerar de</h2>
+    <p>Den här guiden håller på att skrivas. Den kommer förklara hur Amex tillfälliga bonuskampanjer (t.ex. "överför 100 000 poäng, få 20% extra") fungerar, hur ofta de brukar dyka upp, och hur du kan hålla koll på aktuella erbjudanden.</p>
+  </article>
+</main>
+
+</body>
+</html>
